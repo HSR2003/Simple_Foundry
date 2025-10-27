@@ -1,0 +1,7 @@
+FundMeTest:testConversionrate() (gas: 14343)
+FundMeTest:testFundFailsWIthoutEnoughETH() (gas: 25168)
+FundMeTest:testFundUpdatesFundDataStructure() (gas: 159785)
+FundMeTest:testMinimumUSDFive() (gas: 5750)
+FundMeTest:testOnlyOwnerCanWithdraw() (gas: 104725)
+FundMeTest:testWithdrawfromFunder() (gas: 90797)
+FundMeTest:testwithdrawfrommultipleusers() (gas: 512737)    
